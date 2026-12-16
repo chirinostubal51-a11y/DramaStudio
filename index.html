@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DramaStudio - Creador de Dramas Cortos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>🎬 DramaStudio</h1>
+    <button id="btn-nuevo-drama" class="btn-primario">+ Nuevo Drama</button>
+  </header>
+
+  <!-- PANTALLA 1: MIS DRAMAS -->
+  <main id="vista-proyectos" class="contenedor">
+    <h2>Mis Dramas Cortos</h2>
+    <div id="lista-proyectos" class="grid-proyectos"></div>
+  </main>
+
+  <!-- PANTALLA 2: EDITOR DE ESCENAS MODULARES -->
+  <section id="vista-editor" class="contenedor oculto">
+    <div class="barra-editor">
+      <button id="btn-volver" class="btn-secundario">← Volver</button>
+      <input type="text" id="titulo-proyecto" placeholder="Título del drama..." />
+      <span id="contador-tiempo" class="badge">0s total</span>
+    </div>
+
+    <div class="workspace">
+      <!-- Columna izquierda: Tarjetas de escenas (10s cada una) -->
+      <div class="columna-escenas">
+        <div id="lista-escenas"></div>
+        <button id="btn-agregar-escena" class="btn-primario">+ Añadir Escena (10s)</button>
+      </div>
+
+      <!-- Columna derecha: Vista previa vertical 9:16 -->
+      <div class="columna-preview">
+        <div class="marco-vertical">
+          <span class="etiqueta-escena" id="prev-numero">Escena 1 · 10s</span>
+          <p class="prev-accion" id="prev-accion">Selecciona o escribe una escena...</p>
+          <div class="subtitulo-box" id="prev-dialogo">"Aquí aparecerá el diálogo"</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
